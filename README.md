@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://media.tenor.com/3bNwEoFIEA0AAAAC/kafka-tv-bored-kafka.gif" alt="Kafka" width="300" />
 
-  <h1>Hey there! I'm Mei 👋</h1>
+  <h1>Hey there! I'm Mei, aka Kafka </h1>
 
   <p><em>Self-taught developer</em></p>
 </div>
