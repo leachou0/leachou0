@@ -8,13 +8,11 @@
 
 ---
 
-### 🚀 About Me
+###  About Me
 
-I'm a developer who enjoys turning ideas into working projects, from small scripts to web apps.
-
-- 🔭 **Currently working on:** my own projects
-- 🌱 **Learning:** new tools and frameworks
-- ⚡ **Fun fact:** *(add your own here)*
+- 18 yo
+- Full-Stack Dev
+- Artist
 
 ---
 
