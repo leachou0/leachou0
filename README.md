@@ -3,16 +3,8 @@
 
   <h1>"When you have a chance to make a choice, make one that you know you won't regret."</h1>
 
-  <p><em>Self-taught developer who sometimes codes. </em></p>
+  <p><em>S"When you have a chance to make a choice, make one that you know you won't regret."</em></p>
 </div>
-
----
-
-###  About Me
-
-- 18 yo
-- Full-Stack Dev
-- Artist
 
 ---
 
