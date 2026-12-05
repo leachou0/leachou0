@@ -3,7 +3,7 @@
 
   <h1>Hey there! I'm Mei 👋</h1>
 
-  <p><em>Developer from France, building things one line at a time.</em></p>
+  <p><em>Self-taught developer</em></p>
 </div>
 
 ---
