@@ -1,9 +1,9 @@
 <div align="center">
   <img src="https://media.tenor.com/3bNwEoFIEA0AAAAC/kafka-tv-bored-kafka.gif" alt="Kafka" width="300" />
 
-  <h1>"When you have a chance to make a choice, make one that you know you won't regret."</h1>
+  <h1>Welcome to the Astral Express!</h1>
 
-  <p><em>S"When you have a chance to make a choice, make one that you know you won't regret."</em></p>
+  <p><em>"When you have a chance to make a choice, make one that you know you won't regret."</em></p>
 </div>
 
 ---
